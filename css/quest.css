@@ -1,16 +1,17 @@
 .quest-shell {
   display: grid;
-  grid-template-columns: 1.35fr 0.9fr;
-  gap: 24px;
+  grid-template-columns: 1.2fr 0.95fr;
+  gap: 28px;
   align-items: start;
+  margin-top: 24px;
 }
 
-.quest-board-card {
+.quest-board-card,
+.quest-log {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: 4px;
   padding: 20px;
-  box-shadow: var(--shadow-sm);
 }
 
 .quest-hud {
@@ -18,107 +19,83 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   margin-bottom: 14px;
-  padding-bottom: 14px;
+  padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
 }
 
 .quest-stats {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.hud-badge {
+  gap: 14px;
   font-family: var(--font-mono);
   font-size: 0.82rem;
-  font-weight: 700;
-  padding: 6px 11px;
-  border-radius: 999px;
-  background: var(--surface-alt);
-  border: 1px solid var(--border);
   color: var(--text);
-}
-
-.hud-badge.accent {
-  background: var(--accent-soft);
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .quest-progress {
   width: 100%;
-  height: 8px;
-  border-radius: 999px;
+  height: 4px;
   background: var(--surface-alt);
-  overflow: hidden;
   margin-bottom: 16px;
 }
 
 .quest-progress-fill {
   height: 100%;
   width: 0%;
-  background: linear-gradient(90deg, var(--accent), var(--success));
-  transition: width 0.25s ease;
+  background: var(--text);
+  transition: width 0.2s ease;
 }
 
 .quest-grid {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
-  gap: 6px;
+  gap: 4px;
   background: var(--surface-alt);
-  padding: 10px;
-  border-radius: var(--radius-sm);
+  padding: 8px;
   border: 1px solid var(--border);
   user-select: none;
 }
 
 .quest-cell {
   aspect-ratio: 1 / 1;
-  border-radius: 8px;
   border: 1px solid var(--border);
   background: var(--surface);
+  color: var(--text);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: 1.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
   cursor: pointer;
-  position: relative;
-  transition: transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .quest-cell:hover {
-  border-color: var(--accent);
+  border-color: var(--text);
 }
 
 .quest-cell.wall {
-  background: color-mix(in srgb, var(--border) 65%, var(--surface-alt));
+  background: var(--border);
+  border-color: transparent;
   cursor: default;
-  border-color: transparent;
-}
-
-.quest-cell.wall:hover {
-  border-color: transparent;
 }
 
 .quest-cell.station {
-  background: var(--accent-soft);
-  border-color: var(--accent);
+  border-color: var(--highlight);
+  color: var(--highlight);
 }
 
 .quest-cell.station.visited {
-  background: color-mix(in srgb, var(--success) 18%, var(--surface));
-  border-color: var(--success);
+  background: var(--surface-alt);
+  border-color: var(--text);
+  color: var(--text);
 }
 
 .quest-cell.player {
-  background: var(--accent);
-  color: #ffffff;
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-soft);
-  transform: scale(1.04);
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
 }
 
 .quest-controls {
@@ -127,29 +104,27 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-top: 16px;
+  margin-top: 14px;
 }
 
 .dpad {
   display: inline-grid;
-  grid-template-columns: repeat(3, 38px);
-  grid-template-rows: repeat(2, 38px);
-  gap: 6px;
+  grid-template-columns: repeat(3, 34px);
+  grid-template-rows: repeat(2, 34px);
+  gap: 4px;
 }
 
 .dpad button {
   border: 1px solid var(--border);
-  background: var(--surface);
+  background: var(--bg);
   color: var(--text);
-  border-radius: 8px;
-  font-size: 1rem;
-  font-weight: 700;
+  border-radius: 3px;
+  font-size: 0.9rem;
   cursor: pointer;
 }
 
 .dpad button:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  border-color: var(--text);
 }
 
 .dpad .up { grid-column: 2; grid-row: 1; }
@@ -158,25 +133,16 @@
 .dpad .right { grid-column: 3; grid-row: 2; }
 
 .quest-hint {
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   color: var(--text-muted);
   margin: 0;
-}
-
-.quest-log {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 22px;
-  box-shadow: var(--shadow-sm);
 }
 
 .station-badge {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--accent);
+  font-size: 0.76rem;
+  color: var(--highlight);
   margin-bottom: 6px;
 }
 
@@ -184,8 +150,7 @@
   list-style: none;
   padding: 0;
   margin: 18px 0 0;
-  display: grid;
-  gap: 8px;
+  border-top: 1px solid var(--border);
 }
 
 .unlocked-item {
@@ -193,30 +158,24 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border);
-  background: var(--surface-alt);
+  padding: 9px 2px;
+  border-bottom: 1px solid var(--border);
   font-size: 0.9rem;
   cursor: pointer;
 }
 
-.unlocked-item.done {
-  border-color: var(--success);
-}
-
 .unlocked-item .state {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   color: var(--text-muted);
 }
 
 .unlocked-item.done .state {
-  color: var(--success);
-  font-weight: 700;
+  color: var(--text);
+  font-weight: 600;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 780px) {
   .quest-shell {
     grid-template-columns: 1fr;
   }

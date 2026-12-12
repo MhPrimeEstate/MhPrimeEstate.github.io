@@ -6,44 +6,39 @@
 
   const STATIONS = {
     "0,3": {
-      id: "background",
-      icon: "🎓",
-      label: "Background",
-      title: "Academic Background",
+      code: "01",
+      label: "IT & Studies",
+      title: "Studying IT",
       xp: 100,
-      text: "First-year computing student taking SITE 1101 (Principles of Information Systems). Interested in how low-level hardware, algorithms, and clean web interfaces connect."
+      text: "I'm studying IT and taking SITE 1101. I like learning things I can actually build or test, not just memorize."
     },
     "0,6": {
-      id: "skills",
-      icon: "⚙️",
-      label: "Skills",
-      title: "Technical Toolkit",
+      code: "02",
+      label: "M&H Estate",
+      title: "M&H Estate",
       xp: 100,
-      text: "HTML5, CSS3, vanilla JavaScript, Git & GitHub Pages, Boolean logic and breadboard circuits, plus sensor calibration for autonomous robots."
+      text: "Outside of university, I'm growing my own real estate agency, M&H Estate. Running it means handling clients, negotiations, and real responsibility every day."
     },
     "2,3": {
-      id: "outreach",
-      icon: "💡",
-      label: "Hour of Code",
-      title: "Community & Outreach",
+      code: "03",
+      label: "Car Flipping",
+      title: "Flipping Cars",
       xp: 100,
-      text: "Co-hosted an Hour of Code session introducing school students to loops, conditionals, and structured debugging through interactive puzzles."
+      text: "I also flip cars on the side — spotting good deals, checking what needs fixing, and selling them. It teaches you to think fast and read people."
     },
     "4,1": {
-      id: "robotics",
-      icon: "🤖",
-      label: "Robotics",
-      title: "Lab & Robotics",
+      code: "04",
+      label: "Hardware & Code",
+      title: "Projects 1 & 2",
       xp: 100,
-      text: "Built and tuned a sensor-guided robot in the lab, iterating on thresholds and turning speed until it could follow curved paths consistently."
+      text: "In Project 1 (25% share) I built the NOT gate and did the voice-over. In Hour of Code (33% share) I helped organize the meeting, made the certificates, and recorded the video."
     },
     "4,6": {
-      id: "goals",
-      icon: "🚀",
-      label: "Next Goals",
-      title: "What’s Next",
+      code: "05",
+      label: "Robotics",
+      title: "Project 3: Robotics",
       xp: 100,
-      text: "Expanding into full-stack web development, contributing to open-source repositories, and building small tools that solve everyday student problems."
+      text: "For Robotics (33% share), I wrote the script for the robot and recorded the voice-over. Seeing code and hardware work together in real life was the best part."
     }
   };
 
@@ -68,7 +63,7 @@
   }
 
   function showStation(st) {
-    stationTagEl.textContent = `${st.icon} ${st.label.toUpperCase()} • +${st.xp} XP`;
+    stationTagEl.textContent = `STATION ${st.code} / +${st.xp} XP`;
     stationTitleEl.textContent = st.title;
     stationTextEl.textContent = st.text;
   }
@@ -76,7 +71,7 @@
   function updateHud() {
     const count = visited.size;
     xpEl.textContent = `${count * 100} XP`;
-    foundEl.textContent = `${count} / ${totalStations} Nodes`;
+    foundEl.textContent = `${count} / ${totalStations} Stations`;
     progressEl.style.width = `${(count / totalStations) * 100}%`;
 
     unlockedListEl.innerHTML = "";
@@ -84,7 +79,7 @@
       const done = visited.has(coord);
       const li = document.createElement("li");
       li.className = `unlocked-item${done ? " done" : ""}`;
-      li.innerHTML = `<span>${st.icon} ${st.label}</span><span class="state">${done ? "UNLOCKED" : "LOCKED"}</span>`;
+      li.innerHTML = `<span>${st.code}. ${st.label}</span><span class="state">${done ? "DONE" : "LOCKED"}</span>`;
       li.addEventListener("click", () => {
         const [r, c] = coord.split(",").map(Number);
         moveTo(r, c);
@@ -93,7 +88,7 @@
     });
 
     if (count === totalStations) {
-      stationTagEl.textContent = "🏆 QUEST COMPLETE • 500 / 500 XP";
+      stationTagEl.textContent = "ALL STATIONS UNLOCKED / 500 XP";
     }
   }
 
@@ -109,18 +104,18 @@
         if (WALLS.has(k)) {
           cell.classList.add("wall");
           cell.disabled = true;
-          cell.setAttribute("aria-label", "Wall");
+          cell.setAttribute("aria-label", "Blocked");
         } else {
           const isPlayer = player.r === r && player.c === c;
           const st = STATIONS[k];
           if (st) {
             cell.classList.add("station");
             if (visited.has(k)) cell.classList.add("visited");
-            cell.textContent = isPlayer ? "🧭" : st.icon;
+            cell.textContent = isPlayer ? "MH" : st.code;
             cell.title = st.label;
             cell.setAttribute("aria-label", `Move to ${st.label}`);
           } else if (isPlayer) {
-            cell.textContent = "🧭";
+            cell.textContent = "MH";
             cell.setAttribute("aria-label", "Your position");
           } else {
             cell.setAttribute("aria-label", `Tile ${r + 1}, ${c + 1}`);
@@ -184,10 +179,10 @@
     resetBtn.addEventListener("click", () => {
       player = { r: 2, c: 0 };
       visited.clear();
-      stationTagEl.textContent = "START • 0 XP";
-      stationTitleEl.textContent = "Explore the Campus Grid";
+      stationTagEl.textContent = "START / 0 XP";
+      stationTitleEl.textContent = "Pick a station";
       stationTextEl.textContent =
-        "Move with Arrow keys, WASD, the D-pad, or click any glowing node to unlock sections of my interactive resume.";
+        "Walk onto any highlighted tile (01–05) to read about my studies, M&H Estate, car flipping, and SITE 1101 work.";
       renderGrid();
       updateHud();
     });
