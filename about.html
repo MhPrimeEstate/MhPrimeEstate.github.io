@@ -4,10 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About — Muhammed Heydarov</title>
-  <meta name="description" content="About Muhammed Heydarov — IT student, car flipper, M&amp;H Estate founder, and interactive resume map." />
-  <link rel="stylesheet" href="css/base.css?v=3" />
-  <link rel="stylesheet" href="css/components.css?v=3" />
-  <link rel="stylesheet" href="css/quest.css?v=3" />
+  <meta name="description" content="About Muhammed Heydarov — IT student, car flipper, and founder of M&amp;H Estate." />
+  <link rel="stylesheet" href="css/base.css?v=4" />
+  <link rel="stylesheet" href="css/components.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -50,79 +49,55 @@
   </header>
 
   <main>
-    <section class="section">
-      <div class="container">
-        <p class="meta-label">About</p>
-        <h1>A bit about me</h1>
-        <div class="two-col">
-          <div>
-            <p class="lead">
-              I'm Muhammed Heydarov, an IT student who likes staying active outside the classroom too.
-            </p>
-            <p>
-              When I'm not studying, I flip cars and work on growing my own real estate agency,
-              <strong>M&amp;H Estate</strong>. Both take a lot of talking to people, thinking on your feet,
-              and not backing down when a deal or a task gets complicated.
-            </p>
-            <p>
-              That mindset carries straight into my university projects — whether it's wiring a NOT gate,
-              organizing an Hour of Code session, or scripting a robot.
-            </p>
-          </div>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="meta-label">About</p>
+          <h1>A bit about me</h1>
+          <p class="lead">
+            I'm Muhammed Heydarov, an IT student who likes staying active outside the classroom too.
+          </p>
+          <p>
+            When I'm not studying, I flip cars and work on growing my own real estate agency,
+            <strong>M&amp;H Estate</strong>. Both take a lot of talking to people, thinking on your feet,
+            and not backing down when a deal or a task gets complicated.
+          </p>
+          <p>
+            That mindset carries straight into my university projects — whether it's wiring a NOT gate,
+            organizing an Hour of Code session, or scripting a robot.
+          </p>
+        </div>
 
-          <div>
-            <h3>What I work with</h3>
-            <ul class="plain-list">
-              <li><strong>Business &amp; ops:</strong> Real estate (M&amp;H Estate), car flipping, client communication, organizing events.</li>
-              <li><strong>Tech &amp; coursework:</strong> HTML, CSS, JavaScript, Git &amp; GitHub, basic breadboard logic gates, robot scripting.</li>
-              <li><strong>Media:</strong> Recording voice-overs, filming project videos, putting together certificates and presentations.</li>
-            </ul>
-          </div>
+        <div>
+          <img
+            class="hero-photo"
+            src="assets/images/profile.jpg"
+            alt="Muhammed Heydarov"
+            width="320"
+            height="400"
+          />
         </div>
       </div>
     </section>
 
     <section class="section">
-      <div class="container">
-        <p class="meta-label">Interactive Resume</p>
-        <h2>Explore my background on the grid</h2>
-        <p>Move across the board with Arrow keys, WASD, the buttons below, or click any numbered tile to unlock each station.</p>
+      <div class="container two-col">
+        <div>
+          <h2>What I work with</h2>
+          <ul class="plain-list">
+            <li><strong>Business &amp; ops:</strong> Real estate (M&amp;H Estate), car flipping, client communication, organizing events.</li>
+            <li><strong>Tech &amp; coursework:</strong> HTML, CSS, JavaScript, Git &amp; GitHub, basic breadboard logic gates, robot scripting.</li>
+            <li><strong>Media:</strong> Recording voice-overs, filming project videos, putting together certificates and presentations.</li>
+          </ul>
+        </div>
 
-        <div class="quest-shell">
-          <div class="quest-board-card">
-            <div class="quest-hud">
-              <div class="quest-stats">
-                <span id="quest-xp">0 XP</span>
-                <span id="quest-found">0 / 5 Stations</span>
-              </div>
-              <button class="btn btn-secondary" id="quest-reset" type="button">Reset</button>
-            </div>
-
-            <div class="quest-progress" aria-hidden="true">
-              <div class="quest-progress-fill" id="quest-progress"></div>
-            </div>
-
-            <div class="quest-grid" id="quest-grid" role="grid" aria-label="Interactive resume board"></div>
-
-            <div class="quest-controls">
-              <div class="dpad" aria-label="Movement controls">
-                <button class="up" type="button" data-move="up" aria-label="Move up">↑</button>
-                <button class="left" type="button" data-move="left" aria-label="Move left">←</button>
-                <button class="down" type="button" data-move="down" aria-label="Move down">↓</button>
-                <button class="right" type="button" data-move="right" aria-label="Move right">→</button>
-              </div>
-              <p class="quest-hint">Keys: Arrows / WASD, or click a tile directly.</p>
-            </div>
-          </div>
-
-          <aside class="quest-log" aria-live="polite">
-            <span class="station-badge" id="station-tag">START / 0 XP</span>
-            <h3 id="station-title">Pick a station</h3>
-            <p id="station-text">
-              Walk onto any highlighted tile (01–05) to read about my studies, M&amp;H Estate, car flipping, and SITE 1101 work.
-            </p>
-            <ul class="unlocked-list" id="unlocked-list"></ul>
-          </aside>
+        <div>
+          <h2>Activities</h2>
+          <ul class="plain-list">
+            <li><strong>M&amp;H Estate:</strong> Growing my own real estate agency and handling client deals.</li>
+            <li><strong>Car flipping:</strong> Finding, checking, and reselling cars on the side.</li>
+            <li><strong>SITE 1101:</strong> Completed hardware logic gates, Hour of Code outreach, robotics, and this website.</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -146,6 +121,5 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/quest.js"></script>
 </body>
 </html>
