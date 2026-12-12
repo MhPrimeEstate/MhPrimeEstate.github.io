@@ -1,42 +1,30 @@
-# SITE 1101 — Personal Portfolio Website
+# Muhammed Heydarov — Personal Website
 
-Static personal portfolio website built with HTML5, CSS3, and vanilla JavaScript for **SITE 1101: Principles of Information Systems**.
+Personal portfolio website built with HTML, CSS, and JavaScript for **SITE 1101: Principles of Information Systems**.
 
-## Features
+## Pages
 
-- **Home (`index.html`)**: Profile introduction, current focus areas, and featured coursework.
-- **About & Interactive Quest (`about.html`)**: Playable grid-based interactive resume quest (keyboard, D-pad, and click navigation with XP progress) alongside qualifications and activities.
-- **Projects (`projects.html`)**: Showcase of Project 1 (Logic Gates), Project 2 (Hour of Code), Project 3 (Autonomous Robotics), and Project 4 (Personal Portfolio) with category filters.
-- **Responsive & Accessible**: Mobile navigation menu, semantic markup, and light/dark theme switcher.
+- **Home (`index.html`)** — short introduction, profile photo, and links to SITE 1101 projects.
+- **About (`about.html`)** — background, skills, and activities.
+- **Projects (`projects.html`)** — overview of Project 1 (Logic Gates), Project 2 (Hour of Code), Project 3 (Robotics), and Project 4 (Personal Website).
 
-## Project Structure
+## Structure
 
 ```text
-SITE-1101/
 ├── index.html
 ├── about.html
 ├── projects.html
 ├── css/
 │   ├── base.css
-│   ├── components.css
-│   └── quest.css
+│   └── components.css
 ├── js/
-│   ├── main.js
-│   └── quest.js
+│   └── main.js
 ├── assets/
 │   └── images/
-│       ├── profile.svg
-│       ├── project-1.svg
-│       ├── project-2.svg
-│       ├── project-3.svg
-│       └── project-4.svg
+│       └── profile.jpg
 └── README.md
 ```
 
-## Running Locally
+## Live Site
 
-Open `index.html` directly in a browser, or run a local static server:
-
-```bash
-python3 -m http.server 8000
-```
+Hosted on GitHub Pages: https://mhprimeestate.github.io/
