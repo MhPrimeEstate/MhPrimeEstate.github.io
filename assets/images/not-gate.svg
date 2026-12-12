@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="NOT gate logic diagram and truth table">
+  <rect width="640" height="260" rx="6" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <g stroke="#111111" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="60" y1="130" x2="155" y2="130"/>
+    <polygon points="155,85 155,175 245,130" fill="#f9fafb"/>
+    <circle cx="257" cy="130" r="10" fill="#ffffff"/>
+    <line x1="267" y1="130" x2="360" y2="130"/>
+  </g>
+  <circle cx="60" cy="130" r="5" fill="#111111"/>
+  <circle cx="360" cy="130" r="5" fill="#1a56db"/>
+  <text x="60" y="112" text-anchor="middle" fill="#111111" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Input A</text>
+  <text x="360" y="112" text-anchor="middle" fill="#1a56db" font-family="-apple-system, sans-serif" font-size="14" font-weight="600">Output (NOT A)</text>
+  <text x="190" y="135" text-anchor="middle" fill="#111111" font-family="-apple-system, sans-serif" font-size="14" font-weight="700">NOT</text>
+
+  <g transform="translate(425, 62)" font-family="-apple-system, sans-serif" font-size="14" fill="#111111">
+    <rect x="0" y="0" width="165" height="132" rx="4" fill="#fafafa" stroke="#e5e7eb" stroke-width="1.5"/>
+    <line x1="0" y1="44" x2="165" y2="44" stroke="#e5e7eb" stroke-width="1.5"/>
+    <line x1="0" y1="88" x2="165" y2="88" stroke="#e5e7eb" stroke-width="1.5"/>
+    <line x1="82" y1="0" x2="82" y2="132" stroke="#e5e7eb" stroke-width="1.5"/>
+    <text x="41" y="27" text-anchor="middle" font-weight="600">A</text>
+    <text x="123" y="27" text-anchor="middle" font-weight="600">NOT A</text>
+    <text x="41" y="71" text-anchor="middle">0</text>
+    <text x="123" y="71" text-anchor="middle" fill="#1a56db" font-weight="600">1</text>
+    <text x="41" y="115" text-anchor="middle">1</text>
+    <text x="123" y="115" text-anchor="middle" fill="#1a56db" font-weight="600">0</text>
+  </g>
+</svg>
