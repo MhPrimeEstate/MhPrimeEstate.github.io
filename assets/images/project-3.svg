@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Project 3 Autonomous Robotics">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#p3bg)"/>
+  <path d="M70 365 C220 365 250 230 400 230 C550 230 580 365 730 365" fill="none" stroke="#34d399" stroke-width="10" stroke-dasharray="18 12"/>
+  <rect x="315" y="155" width="170" height="120" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="4"/>
+  <rect x="345" y="182" width="110" height="44" rx="10" fill="#0f172a" stroke="#6ee7b7" stroke-width="2"/>
+  <circle cx="378" cy="204" r="10" fill="#34d399"/>
+  <circle cx="422" cy="204" r="10" fill="#34d399"/>
+  <rect x="290" y="180" width="24" height="72" rx="8" fill="#475569"/>
+  <rect x="486" y="180" width="24" height="72" rx="8" fill="#475569"/>
+  <path d="M400 120 V155" stroke="#6ee7b7" stroke-width="4"/>
+  <circle cx="400" cy="112" r="10" fill="#fbbf24"/>
+  <text x="48" y="68" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="24" font-weight="700">PROJECT 03 // ROBOTICS</text>
+  <text x="48" y="452" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="16">Sensors • Line Following • Autonomous Navigation</text>
+</svg>
