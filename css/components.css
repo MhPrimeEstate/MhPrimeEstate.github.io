@@ -212,11 +212,8 @@
 }
 
 .project-entry {
-  display: grid;
-  grid-template-columns: 0.95fr 1.15fr;
-  gap: 28px;
-  align-items: start;
-  padding-bottom: 40px;
+  display: block;
+  padding-bottom: 32px;
   border-bottom: 1px solid var(--border);
 }
 
