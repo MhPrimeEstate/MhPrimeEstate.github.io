@@ -48,8 +48,8 @@
         <div class="intro-text">
           <h1>About Me</h1>
           <p>
-            My name is Muhammed Heydarov, and I study IT. Outside of university, I spend most of my time
-            working on my own things.
+            I’m Muhammed Heydarov, an IT student. This semester I went from wiring a NOT gate
+            on a breadboard to writing a script for a robot.
           </p>
           <p>
             I flip cars and run a real estate agency called <strong>M&amp;H Estate</strong>. Dealing with
@@ -68,6 +68,17 @@
           <li>Breadboard logic gates and robot scripting</li>
           <li>Filming videos and recording voice-overs</li>
         </ul>
+      </section>
+
+      <section class="content-section" id="challenge" hidden>
+        <h2>Take over my day</h2>
+        <p>Try three sample decisions from my week. Earn one point for each first try.</p>
+        <progress max="3" value="0" aria-label="Tasks completed"></progress>
+        <p id="score"></p>
+        <h3 id="task" tabindex="-1"></h3>
+        <div id="choices"></div>
+        <p id="feedback" role="status"></p>
+        <button type="button" id="advance" hidden>Next task</button>
       </section>
 
       <section class="content-section">
@@ -99,5 +110,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/challenge.js"></script>
 </body>
 </html>

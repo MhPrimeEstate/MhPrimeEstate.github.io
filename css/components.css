@@ -250,3 +250,42 @@
     gap: 12px;
   }
 }
+
+/* About challenge */
+#challenge progress {
+  display: block;
+  width: 100%;
+  accent-color: var(--link);
+}
+
+#score {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+#choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+#challenge button {
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+#challenge button:enabled {
+  cursor: pointer;
+}
+
+#challenge button:enabled:hover,
+#challenge .correct,
+#challenge #advance {
+  border-color: var(--link);
+  color: var(--link);
+}
