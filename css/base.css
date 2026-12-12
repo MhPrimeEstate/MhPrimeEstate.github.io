@@ -66,9 +66,15 @@ main {
 
 .container {
   width: 100%;
-  max-width: 780px;
+  max-width: 792px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding-inline: 24px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-inline: 16px;
+  }
 }
 
 h1, h2, h3 {
@@ -91,7 +97,7 @@ h3 {
 }
 
 p {
-  margin: 0 0 14px;
+  margin: 0 0 16px;
   color: var(--text);
 }
 
