@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Farid</title>
+  <meta name="description" content="Coursework and engineering projects completed for SITE 1101." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">F</span>
+        <span>Farid</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; Quest</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          class="icon-btn"
+          href="https://github.com/faridbtw/SITE-1101"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub repository"
+          title="View source on GitHub"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+        </a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">☾</button>
+        <button
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Portfolio</span>
+          <h1>Projects</h1>
+          <p class="lead">
+            Hands-on projects completed throughout SITE 1101 — covering digital logic, community teaching,
+            autonomous robotics, and web development.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all">All (4)</button>
+          <button class="filter-btn" type="button" data-filter="hardware">Hardware &amp; Robotics</button>
+          <button class="filter-btn" type="button" data-filter="outreach">Outreach</button>
+          <button class="filter-btn" type="button" data-filter="web">Web</button>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-hover project-card" data-category="hardware">
+            <div class="project-media">
+              <img src="assets/images/project-1.svg" alt="Project 1 logic gates circuit illustration" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Project 01 • Hardware Foundations</span>
+              <h2>How Does Hardware Work? (Logic Gates)</h2>
+              <p>
+                With my team, I wired AND, OR, and NOT logic gates on a breadboard using transistors, resistors,
+                and LEDs. Testing every input combination against our truth tables made Boolean algebra concrete
+                and showed how simple switches scale up to real processors.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Breadboard</li>
+                <li class="tag">Boolean Logic</li>
+                <li class="tag">Teamwork</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card-hover project-card" data-category="outreach">
+            <div class="project-media">
+              <img src="assets/images/project-2.svg" alt="Project 2 Hour of Code workshop illustration" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Project 02 • Community Outreach</span>
+              <h2>Hour of Code</h2>
+              <p>
+                We organized and ran an Hour of Code session for local school students, guiding them through
+                visual programming puzzles built around loops, conditionals, and debugging. Explaining concepts
+                without jargon pushed me to understand the fundamentals even more clearly.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Teaching</li>
+                <li class="tag">Algorithms</li>
+                <li class="tag">Communication</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card-hover project-card" data-category="hardware">
+            <div class="project-media">
+              <img src="assets/images/project-3.svg" alt="Project 3 autonomous robotics illustration" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Project 03 • Robotics</span>
+              <h2>Autonomous Robotics Challenge</h2>
+              <p>
+                Built and calibrated a wheeled robot capable of following a curved track and stopping before
+                obstacles. Most of our time went into tuning sensor thresholds and smoothing out sharp turns
+                when lighting conditions changed in the lab.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Sensors</li>
+                <li class="tag">Control Loops</li>
+                <li class="tag">Testing</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card-hover project-card" data-category="web">
+            <div class="project-media">
+              <img src="assets/images/project-4.svg" alt="Project 4 personal portfolio website illustration" />
+            </div>
+            <div class="project-body">
+              <span class="project-meta">Project 04 • Web Development</span>
+              <h2>Personal Portfolio Website</h2>
+              <p>
+                Designed and coded this multi-page static website using semantic HTML, modular CSS, and vanilla
+                JavaScript — including a light/dark theme toggle, project filters, and a playable interactive
+                resume quest on the About page, deployed via GitHub Pages.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">HTML5</li>
+                <li class="tag">CSS3</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">GitHub Pages</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="footer-year">2026</span> Farid • SITE 1101 Personal Website</p>
+      <div class="footer-links">
+        <a
+          class="footer-repo-link"
+          href="https://github.com/faridbtw/SITE-1101"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </svg>
+          <span>GitHub Repository</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
