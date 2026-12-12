@@ -6,7 +6,7 @@ Personal portfolio website built with HTML, CSS, and JavaScript for **SITE 1101:
 
 - **Home (`index.html`)** — short introduction, profile photo, and links to SITE 1101 projects.
 - **About (`about.html`)** — background, skills, and activities.
-- **Projects (`projects.html`)** — overview of Project 1 (Logic Gates), Project 2 (Hour of Code), Project 3 (Robotics), and Project 4 (Personal Website).
+- **Projects (`projects.html`)** — overview of Project 1 (Logic Gates), Project 2 (Hour of Code), and Project 3 (Robotics).
 
 ## Structure
 
