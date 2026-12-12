@@ -1,27 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Project 2 Hour of Code Workshop">
-  <defs>
-    <linearGradient id="p2bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#172554"/>
-      <stop offset="100%" stop-color="#312e81"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="500" fill="url(#p2bg)"/>
-  <rect x="70" y="110" width="320" height="260" rx="16" fill="#0f172a" stroke="#6366f1" stroke-width="2"/>
-  <circle cx="98" cy="136" r="6" fill="#f87171"/>
-  <circle cx="118" cy="136" r="6" fill="#fbbf24"/>
-  <circle cx="138" cy="136" r="6" fill="#4ade80"/>
-  <rect x="96" y="168" width="180" height="32" rx="8" fill="#f59e0b"/>
-  <text x="112" y="189" fill="#0f172a" font-family="ui-monospace, monospace" font-size="14" font-weight="700">when run</text>
-  <rect x="116" y="210" width="210" height="32" rx="8" fill="#3b82f6"/>
-  <text x="132" y="231" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="700">repeat 4 times</text>
-  <rect x="136" y="252" width="190" height="32" rx="8" fill="#10b981"/>
-  <text x="152" y="273" fill="#0f172a" font-family="ui-monospace, monospace" font-size="14" font-weight="700">move forward()</text>
-  <rect x="136" y="294" width="170" height="32" rx="8" fill="#a855f7"/>
-  <text x="152" y="315" fill="#ffffff" font-family="ui-monospace, monospace" font-size="14" font-weight="700">turn right()</text>
-  <rect x="435" y="130" width="290" height="220" rx="16" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
-  <text x="580" y="215" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="44" font-weight="800">HOUR OF</text>
-  <text x="580" y="268" text-anchor="middle" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="44" font-weight="800">CODE</text>
-  <text x="580" y="310" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="15">Community Outreach Session</text>
-  <text x="70" y="68" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="24" font-weight="700">PROJECT 02 // HOUR OF CODE</text>
-  <text x="70" y="452" fill="#c7d2fe" font-family="ui-monospace, monospace" font-size="16">Algorithmic Thinking • Block Coding • Mentoring Students</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Hour of Code session and certificate sketch">
+  <rect width="800" height="500" fill="#eceae2"/>
+  <rect x="44" y="44" width="712" height="412" fill="none" stroke="#161614" stroke-width="1.5"/>
+  <text x="72" y="92" fill="#57564f" font-family="ui-monospace, monospace" font-size="16">PROJECT 02 / HOUR OF CODE</text>
+  <rect x="84" y="136" width="290" height="240" fill="#fbfaf7" stroke="#161614" stroke-width="2"/>
+  <text x="108" y="176" fill="#57564f" font-family="ui-monospace, monospace" font-size="14">SESSION CHECKLIST</text>
+  <line x1="108" y1="192" x2="348" y2="192" stroke="#d5d2c8" stroke-width="1.5"/>
+  <text x="108" y="230" fill="#161614" font-family="ui-monospace, monospace" font-size="15">[x] Organize meeting</text>
+  <text x="108" y="270" fill="#161614" font-family="ui-monospace, monospace" font-size="15">[x] Design certificates</text>
+  <text x="108" y="310" fill="#161614" font-family="ui-monospace, monospace" font-size="15">[x] Record event video</text>
+  <text x="108" y="350" fill="#b45309" font-family="ui-monospace, monospace" font-size="15">Share: 33%</text>
+
+  <rect x="416" y="156" width="300" height="200" fill="#fbfaf7" stroke="#161614" stroke-width="2"/>
+  <rect x="428" y="168" width="276" height="176" fill="none" stroke="#d5d2c8" stroke-width="1.5"/>
+  <text x="566" y="220" text-anchor="middle" fill="#57564f" font-family="ui-monospace, monospace" font-size="13">CERTIFICATE OF COMPLETION</text>
+  <text x="566" y="264" text-anchor="middle" fill="#161614" font-family="Georgia, serif" font-size="30">Hour of Code</text>
+  <line x1="476" y1="294" x2="656" y2="294" stroke="#161614" stroke-width="1.5"/>
+  <text x="566" y="320" text-anchor="middle" fill="#57564f" font-family="ui-monospace, monospace" font-size="12">SITE 1101 OUTREACH</text>
 </svg>

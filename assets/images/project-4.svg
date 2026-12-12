@@ -1,23 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Project 4 Personal Portfolio Website">
-  <defs>
-    <linearGradient id="p4bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1e1b4b"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="500" fill="url(#p4bg)"/>
-  <rect x="90" y="105" width="620" height="300" rx="16" fill="#0f172a" stroke="#60a5fa" stroke-width="2"/>
-  <rect x="90" y="105" width="620" height="38" rx="16" fill="#1e293b"/>
-  <circle cx="118" cy="124" r="6" fill="#f87171"/>
-  <circle cx="138" cy="124" r="6" fill="#fbbf24"/>
-  <circle cx="158" cy="124" r="6" fill="#4ade80"/>
-  <rect x="128" y="172" width="230" height="24" rx="6" fill="#3b82f6"/>
-  <rect x="128" y="210" width="320" height="14" rx="5" fill="#475569"/>
-  <rect x="128" y="236" width="280" height="14" rx="5" fill="#475569"/>
-  <rect x="128" y="276" width="160" height="90" rx="10" fill="#1e293b" stroke="#334155"/>
-  <rect x="308" y="276" width="160" height="90" rx="10" fill="#1e293b" stroke="#334155"/>
-  <rect x="488" y="276" width="184" height="90" rx="10" fill="#1e293b" stroke="#334155"/>
-  <circle cx="585" cy="210" r="46" fill="#2563eb" opacity="0.9"/>
-  <text x="48" y="68" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="24" font-weight="700">PROJECT 04 // PERSONAL PORTFOLIO</text>
-  <text x="48" y="452" fill="#93c5fd" font-family="ui-monospace, monospace" font-size="16">HTML5 • CSS3 • Vanilla JavaScript • GitHub Pages</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Personal website wireframe">
+  <rect width="800" height="500" fill="#eceae2"/>
+  <rect x="44" y="44" width="712" height="412" fill="none" stroke="#161614" stroke-width="1.5"/>
+  <text x="72" y="92" fill="#57564f" font-family="ui-monospace, monospace" font-size="16">PROJECT 04 / PERSONAL WEBSITE</text>
+  <rect x="110" y="128" width="580" height="276" fill="#fbfaf7" stroke="#161614" stroke-width="2"/>
+  <line x1="110" y1="168" x2="690" y2="168" stroke="#161614" stroke-width="1.5"/>
+  <text x="132" y="153" fill="#161614" font-family="ui-monospace, monospace" font-size="13">mhprimeestate.github.io</text>
+  <rect x="142" y="198" width="240" height="16" fill="#161614"/>
+  <rect x="142" y="228" width="300" height="10" fill="#d5d2c8"/>
+  <rect x="142" y="248" width="260" height="10" fill="#d5d2c8"/>
+  <rect x="142" y="284" width="110" height="32" fill="#161614"/>
+  <rect x="264" y="284" width="110" height="32" fill="none" stroke="#161614" stroke-width="1.5"/>
+  <rect x="500" y="196" width="150" height="176" fill="#eceae2" stroke="#161614" stroke-width="1.5"/>
+  <text x="575" y="289" text-anchor="middle" fill="#57564f" font-family="ui-monospace, monospace" font-size="13">PHOTO</text>
 </svg>
