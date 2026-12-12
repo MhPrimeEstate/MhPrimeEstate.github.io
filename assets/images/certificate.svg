@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 208">
+  <rect width="360" height="208" fill="#eef4ff"/>
+  <g transform="rotate(-5 180 104)">
+    <rect x="70" y="36" width="230" height="150" rx="4" fill="#cadbff"/>
+    <rect x="64" y="29" width="230" height="150" rx="4" fill="white" stroke="#19335c" stroke-width="2"/>
+    <path d="M76 66V41h25m156 0h25v25M76 142v25h25" fill="none" stroke="#245ad5" stroke-width="3"/>
+    <g text-anchor="middle" fill="#19335c">
+      <text x="179" y="65" font-family="Helvetica, sans-serif" font-size="12" letter-spacing="2">CERTIFICATE</text>
+      <text x="179" y="100" font-family="Georgia, serif" font-size="27">Hour of Code</text>
+    </g>
+    <path d="M98 132h122m-98 13h74" stroke="#8096bc" stroke-width="2"/>
+    <path d="M241 140l-5 27 14-8 13 8-5-27" fill="#efaa36"/>
+    <circle cx="250" cy="134" r="19" fill="#245ad5"/>
+    <path d="M241 134l6 6 12-13" fill="none" stroke="white" stroke-width="3"/>
+  </g>
+</svg>

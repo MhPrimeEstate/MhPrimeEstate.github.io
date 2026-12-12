@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 208">
+  <rect width="360" height="208" fill="#eef4ff"/>
+  <g stroke="#19335c" stroke-width="3" stroke-linejoin="round" fill="white">
+    <path d="M46 89h93m85 0h90M139 47v84l72-42z"/>
+    <circle cx="219" cy="89" r="8"/>
+    <circle cx="46" cy="89" r="7"/>
+    <circle cx="314" cy="89" r="7" fill="#245ad5"/>
+  </g>
+  <g font-family="Helvetica, sans-serif" text-anchor="middle" font-size="17" fill="#19335c">
+    <text x="46" y="65">Input</text>
+    <text x="314" y="65">Output</text>
+    <text x="165" y="95" font-size="14" font-weight="bold">NOT</text>
+    <text x="180" y="171" font-family="monospace" font-size="21" fill="#184aba">0 → 1     |     1 → 0</text>
+  </g>
+</svg>

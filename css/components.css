@@ -209,3 +209,44 @@
     gap: 2px;
   }
 }
+
+.project-item {
+  display: flow-root;
+  scroll-margin-top: 16px;
+}
+
+.project-item figure {
+  float: right;
+  width: 36%;
+  margin: 0 0 0 24px;
+}
+
+.project-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-item figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+@media (max-width: 640px) {
+  .project-item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .project-item figure {
+    order: 1;
+    width: min(100%, 360px);
+    margin: 0;
+  }
+
+  .nav-right, .nav-links {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
